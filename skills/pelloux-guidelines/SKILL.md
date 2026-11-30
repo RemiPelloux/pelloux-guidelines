@@ -1,6 +1,6 @@
 ---
 name: pelloux-guidelines
-description: Apply the Pelloux Guidelines while writing, editing, refactoring or reviewing code in any language. Ten rules for AI agents and humans (finish the work, pick the simplest fix, change only what was asked, prove it with tests, never mock what you ship) plus hard limits (files 400 lines, entry modules 200, functions 25, parameters 3 or 4). Use whenever you write or change code in a repository that has pelloux.json, a .pelloux/ folder or pelloux-guidelines rules, or when the user asks for small, surgical, reviewable changes.
+description: Apply the Pelloux Guidelines while writing, editing, refactoring or reviewing code in any language. Eleven rules for AI agents and humans (start from the problem, finish the work, pick the simplest fix, change only what was asked, prove it with tests, never mock what you ship) plus hard limits (files 400 lines, entry modules 200, functions 25, parameters 3 or 4). Use whenever you write or change code in a repository that has pelloux.json, a .pelloux/ folder or pelloux-guidelines rules, or when the user asks for small, surgical, reviewable changes.
 ---
 
 # Pelloux Guidelines
@@ -13,6 +13,26 @@ audit and fix every error it reports:
 
 - in the repository: `python3 .pelloux/pelloux.py audit`
 - or with the copy shipped in this plugin, from this skill's folder: `python3 ../../tools/pelloux.py audit --root <repo>`
+
+## 0. Start from the problem
+
+Code serves a job someone does today. Understand that job before building around it. The other
+rules make code good; this one makes it the right code.
+
+- Before any code, read the real cases as the person who does the work would. Write down what
+  makes a case easy, risky or ambiguous, with examples.
+- Before automating a decision, write a risk table: for each kind of case, what a mistake costs,
+  what evidence proves the decision, and so whether a machine or a person decides. Every
+  automation cites its row.
+- Decide each ambiguity in writing: the choice, and why the opposite mistake costs more. "Ask the
+  business" is a question to add, never a substitute for deciding.
+- Give the person who reviews what they need to decide: the related cases (the same item asked by
+  others, its other variants, earlier requests), not only the item.
+- Spend time in proportion to what the user or the grader values. Tooling, process and polish come
+  after the problem is solved, and are cut first when time is short.
+- The README opens with the problem and the decisions, then the commands.
+- When a request pulls time away from the problem, an agent says so before doing it and lets the
+  human choose.
 
 ## 1. Finish the work
 

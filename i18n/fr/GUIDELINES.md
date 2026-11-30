@@ -1,13 +1,34 @@
 # Pelloux Guidelines
 
 Une discipline de code pour les humains et les agents IA qui travaillent sur la même base de code.
-Dix règles, quelques chiffres non négociables, et une machine qui les vérifie avant chaque commit.
+Onze règles, quelques chiffres non négociables, et une machine qui les vérifie avant chaque commit.
 
 Les profils de langage dans `languages/` ajoutent des limites, des idiomes et des réglages de
 linter propres à chaque stack. Quand un profil donne un autre chiffre pour son langage, le profil
 l'emporte. Tout le reste s'applique à tous les langages.
 
 ---
+
+## 0. Partir du problème
+
+Le code sert un métier que quelqu'un exerce aujourd'hui. Comprendre ce métier avant de construire
+autour. Les autres règles rendent le code bon ; celle-ci en fait le bon code.
+
+- Avant tout code, lire les vrais cas comme la personne qui fait le travail. Écrire ce qui rend un
+  cas facile, risqué ou ambigu, avec des exemples.
+- Avant d'automatiser une décision, écrire une table de risque : pour chaque type de cas, ce que
+  coûte une erreur, ce qui prouve la décision, et donc si une machine ou une personne décide.
+  Chaque automatisation cite sa ligne.
+- Trancher chaque ambiguïté par écrit : le choix, et pourquoi l'erreur inverse coûte plus cher.
+  « Demander au métier » est une question à ajouter, jamais un substitut à la décision.
+- Donner à la personne qui relit de quoi décider : les cas liés (le même élément demandé par
+  d'autres, ses autres variantes, les demandes antérieures), pas seulement l'élément.
+- Répartir le temps selon ce qui compte pour l'utilisateur ou pour l'évaluateur. L'outillage, le
+  processus et la finition viennent après le problème, et sont coupés en premier quand le temps
+  manque.
+- Le README commence par le problème et les décisions, puis les commandes.
+- Quand une demande éloigne du problème, un agent le dit avant de la faire et laisse l'humain
+  choisir.
 
 ## 1. Terminer le travail
 

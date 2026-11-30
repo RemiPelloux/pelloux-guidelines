@@ -1,6 +1,6 @@
 ---
 name: pelloux-guidelines
-description: Apply the Pelloux Guidelines while writing, editing, refactoring or reviewing code in any language. Ten rules for AI agents and humans (finish the work, pick the simplest fix, change only what was asked, prove it with tests, never mock what you ship) plus hard limits (files 400 lines, entry modules 200, functions 25, parameters 3 or 4). Use whenever you write or change code in a repository that has pelloux.json, a .pelloux/ folder or pelloux-guidelines rules, or when the user asks for small, surgical, reviewable changes.
+description: Apply the Pelloux Guidelines while writing, editing, refactoring or reviewing code in any language. Eleven rules for AI agents and humans (start from the problem, finish the work, pick the simplest fix, change only what was asked, prove it with tests, never mock what you ship) plus hard limits (files 400 lines, entry modules 200, functions 25, parameters 3 or 4). Use whenever you write or change code in a repository that has pelloux.json, a .pelloux/ folder or pelloux-guidelines rules, or when the user asks for small, surgical, reviewable changes.
 ---
 
 # Pelloux Guidelines
