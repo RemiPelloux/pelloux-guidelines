@@ -10,7 +10,7 @@
     {
       "name": "pelloux-guidelines",
       "source": "./",
-      "description": "Ten rules, hard size limits, nine language profiles, four skills and a live size guard for the agent loop."
+      "description": "Eleven rules, hard size limits, nine language profiles, four skills and a live size guard for the agent loop."
     }
   ]
 }

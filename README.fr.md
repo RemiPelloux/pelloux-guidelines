@@ -22,7 +22,7 @@ arguments, réécrivent du code que personne ne leur a demandé de toucher, et o
 `console.log`. Chacun de ces travers rend le diff plus dur à lire, et c'est la relecture qui fait
 goulot d'étranglement.
 
-Les Pelloux Guidelines, ce sont dix règles et quelques chiffres non négociables qui gardent le code
+Les Pelloux Guidelines, ce sont onze règles et quelques chiffres non négociables qui gardent le code
 écrit par les agents assez court pour être relu. Elles sont assez courtes pour tenir dans le
 contexte de chaque agent, et elles viennent avec un audit sans dépendance qui les vérifie dans la
 boucle de l'agent, avant chaque commit et en CI. Le code legacy est tenu par le ratchet (cliquet) :
@@ -31,10 +31,11 @@ on peut les adopter dès aujourd'hui sur une grosse base de code, sans tout corr
 Au départ, c'était le fichier de règles d'une seule équipe produit. Elles tournent aujourd'hui dans
 plus de trente dépôts, en TypeScript, PHP, Python, Dart, Rust et Swift.
 
-## Les dix règles
+## Les onze règles
 
 | | Règle | En une ligne |
 |---|---|---|
+| 0 | [Partir du problème](i18n/fr/GUIDELINES.md#0-partir-du-problème) | Lire les vrais cas, écrire une table de risque, trancher les ambiguïtés. L'outillage vient après. |
 | 1 | [Terminer le travail](i18n/fr/GUIDELINES.md#1-terminer-le-travail) | Un plan ou une liste d'étapes pour l'utilisateur, ce n'est pas terminé. L'exécuter, le vérifier. |
 | 2 | [Réfléchir avant de coder](i18n/fr/GUIDELINES.md#2-réfléchir-avant-de-coder) | Énoncer ses hypothèses. Lister les lectures d'une demande floue. Demander. |
 | 3 | [Choisir la correction la plus simple](i18n/fr/GUIDELINES.md#3-choisir-la-correction-la-plus-simple) | Nommer trois approches. Par défaut, corriger au point de défaillance. |

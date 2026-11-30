@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0, 2026-11-30
+
+- New rule 0, "Start from the problem" ("Partir du problème" in French): read the real cases before
+  any code, write a risk table before automating a decision, decide ambiguities in writing, give
+  the reviewer the related cases, and spend time on the problem before tooling. It comes from a
+  graded case study where the code was strong and the judgement on the business cases was what
+  the reviewers missed.
+
 ## 1.1.0, 2026-11-15
 
 - New audit rule `deep-import`: relative imports that climb more than two levels (`../../../x`)

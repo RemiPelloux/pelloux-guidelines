@@ -21,7 +21,7 @@ AI agents write code faster than anyone can review it. Left alone they write 600
 leave `console.log` behind. Every one of those makes the diff harder to read, and the reviewer is
 the bottleneck.
 
-The Pelloux Guidelines are ten rules and a few hard numbers that keep agent-written code small
+The Pelloux Guidelines are eleven rules and a few hard numbers that keep agent-written code small
 enough to review. They are short enough to sit in every agent's context, and they come with a
 zero-dependency audit that checks them in the agent loop, before every commit and in CI. Legacy
 code is held by a ratchet, so you can adopt them on a large codebase today without fixing it first.
@@ -29,10 +29,11 @@ code is held by a ratchet, so you can adopt them on a large codebase today witho
 They started as the rule file of one product team and now run in more than thirty repositories,
 across TypeScript, PHP, Python, Dart, Rust and Swift.
 
-## The ten rules
+## The eleven rules
 
 | | Rule | In one line |
 |---|---|---|
+| 0 | [Start from the problem](GUIDELINES.md#0-start-from-the-problem) | Read the real cases, write a risk table, decide ambiguities. Tooling comes after. |
 | 1 | [Finish the work](GUIDELINES.md#1-finish-the-work) | A plan or a list of steps for the user is not done. Run it, verify it. |
 | 2 | [Think before coding](GUIDELINES.md#2-think-before-coding) | State assumptions. List the readings of an unclear request. Ask. |
 | 3 | [Pick the simplest fix](GUIDELINES.md#3-pick-the-simplest-fix) | Name three approaches. Default to the fix at the failure point. |

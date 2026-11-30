@@ -1,6 +1,6 @@
 # Pelloux Guidelines
 
-Coding discipline for humans and AI agents working in the same codebase. Ten rules, a few hard
+Coding discipline for humans and AI agents working in the same codebase. Eleven rules, a few hard
 numbers, and a machine that checks them before every commit.
 
 Language profiles in `languages/` add stack-specific limits, idioms and linter settings. When a
@@ -8,6 +8,26 @@ profile gives a different number for its language, the profile wins. Everything 
 to every language.
 
 ---
+
+## 0. Start from the problem
+
+Code serves a job someone does today. Understand that job before building around it. The other
+rules make code good; this one makes it the right code.
+
+- Before any code, read the real cases as the person who does the work would. Write down what
+  makes a case easy, risky or ambiguous, with examples.
+- Before automating a decision, write a risk table: for each kind of case, what a mistake costs,
+  what evidence proves the decision, and so whether a machine or a person decides. Every
+  automation cites its row.
+- Decide each ambiguity in writing: the choice, and why the opposite mistake costs more. "Ask the
+  business" is a question to add, never a substitute for deciding.
+- Give the person who reviews what they need to decide: the related cases (the same item asked by
+  others, its other variants, earlier requests), not only the item.
+- Spend time in proportion to what the user or the grader values. Tooling, process and polish come
+  after the problem is solved, and are cut first when time is short.
+- The README opens with the problem and the decisions, then the commands.
+- When a request pulls time away from the problem, an agent says so before doing it and lets the
+  human choose.
 
 ## 1. Finish the work
 
